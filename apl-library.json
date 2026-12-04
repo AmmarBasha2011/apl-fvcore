@@ -1,0 +1,20 @@
+{
+  "name": "fvcore",
+  "package": "fvcore",
+  "version": "1.0.0",
+  "title": "مكتبة fvcore — مكتبة fvcore للغة APL للغة APL",
+  "description": "مكتبة fvcore للغة APL. كلمات عربية للغة APL تلف حزمة fvcore.",
+  "entry": "fvcore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fvcore"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fvcore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fvcore"
+}
